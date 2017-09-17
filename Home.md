@@ -1,6 +1,6 @@
-API Docs
+# API Docs
 
-#### Response Sample:
+## Response Sample:
 ```
 {
     status:int,    # result code[1: success, 0: fail]
@@ -10,10 +10,10 @@ API Docs
 }
 ```
 
-#### Error Code List
+## Error Code List
+TODO
 
-
-####  API List
+##  API List
 Name|Method|Url|Desc
 ---|---|---|---
 [Index](doc-api-index)|GET|/|

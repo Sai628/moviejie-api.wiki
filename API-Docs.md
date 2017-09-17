@@ -15,5 +15,4 @@
 ####  API List
 Name|Method|Url|Desc
 ---|---|---|---
-Index|||
-[首页](doc-api-index)|GET|/|
+[Index](doc-api-index)|GET|/|
